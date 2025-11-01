@@ -1,7 +1,7 @@
 export default {
 	async fetch(request, env) {
 		const inputs = {
-			prompt: "cyberpunk cat",
+			prompt: "transparent background and the cat in the center of picture, color of cat: orange and white, he has a flame out from his mouth",
 		};
 
 		const response = await env.AI.run(
